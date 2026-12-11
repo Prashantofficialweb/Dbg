@@ -4,8 +4,8 @@
   "description": "Darbhanga Sikho Focus on great future of Student by providing affordable price education.",
   "start_url": "https://darbhangasikho.blogspot.com/",
   "display": "standalone",
-  "background_color": "#87f59b",
-  "theme_color": "#87f59b",
+  "background_color": "#00674f",
+  "theme_color": "#00674f",
   "orientation": "any",
   "gcm_sender_id": "482941778795",
   "icons": [
