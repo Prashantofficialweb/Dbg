@@ -1,6 +1,6 @@
 {
   "name": "Darbhanga Sikho",
-  "short_name": "Darbhanga Sikho",
+  "short_name": "DS-EDU",
   "description": "Darbhanga Sikho Focus on great future of Student by providing affordable price education.",
   "start_url": "https://darbhangasikho.blogspot.com/",
   "display": "standalone",
